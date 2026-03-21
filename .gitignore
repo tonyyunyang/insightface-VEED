@@ -3,6 +3,21 @@ __pycache__/
 *.py[cod]
 *$py.class
 
+# Local large assets
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.onnx
+*.ckpt
+*.pth
+*.pt
+*.bin
+*.safetensors
+*.npy
+*.npz
+
 # C extensions
 *.so
 
